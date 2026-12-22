@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "https://sanaraasloveofficial.my.canva.site/porto-keby/project" },
+    { "source": "/(.*)", "destination": "https://sanaraasloveofficial.my.canva.site/$1" }
+  ]
+}
