@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "https://sanaraasloveofficial.my.canva.site/kayla-portfolio/about-me" },
+    { "source": "/(.*)", "destination": "https://sanaraasloveofficial.my.canva.site/$1" }
+  ]
+}
